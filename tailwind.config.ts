@@ -1,0 +1,3 @@
+import type { Config } from "tailwindcss";
+const config: Config = {content:["./app/**/*.{ts,tsx}","./components/**/*.{ts,tsx}","./lib/**/*.{ts,tsx}"],theme:{extend:{fontFamily:{sans:["var(--font-geist-sans)","Inter","system-ui","sans-serif"]},boxShadow:{premium:"0 24px 80px rgba(37, 99, 235, .14)",soft:"0 12px 35px rgba(15, 23, 42, .08)"},backgroundImage:{mesh:"radial-gradient(circle at 15% 10%, rgba(59,130,246,.16), transparent 30%), radial-gradient(circle at 85% 5%, rgba(168,85,247,.16), transparent 28%), radial-gradient(circle at 70% 75%, rgba(6,182,212,.14), transparent 33%)"}}},plugins:[]};
+export default config;

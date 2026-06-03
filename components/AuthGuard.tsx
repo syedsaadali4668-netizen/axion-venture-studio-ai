@@ -1,0 +1,2 @@
+"use client"; import { useEffect, useState } from "react"; import { useRouter } from "next/navigation"; import { currentUser } from "@/lib/local-db";
+export function AuthGuard({children}:{children:React.ReactNode}){const r=useRouter(); const [ok,setOk]=useState(false); useEffect(()=>{if(!currentUser()) r.replace("/auth"); else setOk(true)},[r]); if(!ok) return <div className="min-h-screen grid place-items-center bg-mesh"><div className="glass rounded-3xl p-8 shadow-premium">Securing your workspace...</div></div>; return <>{children}</>}

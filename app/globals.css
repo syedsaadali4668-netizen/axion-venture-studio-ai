@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink:#08111f; --muted:#64748b; }
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:var(--ink);background:#f8fbff;}
+::selection{background:#c7d2fe;color:#111827}
+.glass{background:rgba(255,255,255,.76);backdrop-filter:blur(18px);border:1px solid rgba(226,232,240,.9)}
+.card-glow{position:relative;overflow:hidden}.card-glow:before{content:"";position:absolute;inset:-1px;background:linear-gradient(120deg,rgba(37,99,235,.22),rgba(168,85,247,.18),rgba(6,182,212,.2));opacity:.75;z-index:-1;border-radius:inherit}.grid-bg{background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:34px 34px}
+.markdown h1{font-size:1.55rem;font-weight:850;margin:1rem 0 .4rem}.markdown h2{font-size:1.25rem;font-weight:800;margin:1rem 0 .35rem}.markdown h3{font-size:1.05rem;font-weight:750;margin:.8rem 0 .25rem}.markdown p{margin:.55rem 0;line-height:1.72;color:#334155}.markdown ul{list-style:disc;padding-left:1.25rem}.markdown li{margin:.3rem 0;color:#334155}.markdown strong{color:#0f172a}.premium-scroll::-webkit-scrollbar{width:8px}.premium-scroll::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:20px}

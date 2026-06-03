@@ -1,0 +1,2 @@
+import { LinkButton } from "@/components/Button";
+export default function NotFound(){return <main className="min-h-screen grid place-items-center bg-mesh"><div className="glass rounded-[2rem] p-10 text-center shadow-premium"><h1 className="text-4xl font-black">Page not found</h1><p className="mt-2 text-slate-500">Return to your venture workspace.</p><LinkButton href="/dashboard" className="mt-6">Go Dashboard</LinkButton></div></main>}
